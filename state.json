@@ -2,6 +2,12 @@
  "facebook": {
   "followers": 8,
   "posts": {
+   "284168364785456_122338521332305889": {
+    "likes": 1,
+    "created": "2026-12-01T07:43:45+0000",
+    "text": "Fait main, chez nous. Posé chez vous.\n\nMoret, c’est un atelier familial de menuiserie, d’ébénisterie et d’agencement à Y",
+    "link": "https://www.facebook.com/reel/1872114497196161/"
+   },
    "284168364785456_122338273646305889": {
     "likes": 0,
     "created": "2026-11-28T15:16:22+0000",
@@ -55,8 +61,14 @@
  "instagram": {
   "followers": 31,
   "posts": {
-   "18163424905507872": {
+   "17957971092272067": {
     "likes": 6,
+    "created": "2026-12-01T07:43:20+0000",
+    "text": "Fait main, chez nous. Posé chez vous.\n\nMoret, c’est un atelier familial de menuiserie, d’ébénisterie et d’agencement à Y",
+    "link": "https://www.instagram.com/reel/DgZeDSKRe3u/"
+   },
+   "18163424905507872": {
+    "likes": 8,
     "created": "2026-11-28T15:16:23+0000",
     "text": "Un escalier en bois massif, c’est une pièce de menuiserie qui traverse le temps.\n\nMesures relevées sur place, ajusté au ",
     "link": "https://www.instagram.com/p/DgSjcxGOEgK/"
@@ -68,13 +80,13 @@
     "link": "https://www.instagram.com/p/DgQCnL4O1c_/"
    },
    "18390171592238005": {
-    "likes": 6,
+    "likes": 7,
     "created": "2026-11-26T15:16:26+0000",
     "text": "Un bar, ce n’est pas un meuble posé dans une pièce. C’est une pièce construite autour d’un service.\n\nChêne à claire-voie",
     "link": "https://www.instagram.com/p/DgNZ4OZR-JE/"
    },
    "17913879633307506": {
-    "likes": 6,
+    "likes": 7,
     "created": "2026-11-25T16:17:11+0000",
     "text": "Le fil du bois suivi d’un panneau à l’autre. C’est un détail que tout le monde voit, et que personne ne remarque.\n\nArmoi",
     "link": "https://www.instagram.com/p/DgK76H4uUax/"
@@ -93,5 +105,5 @@
    }
   }
  },
- "last_run": "2026-12-01T03:58:53+0000"
+ "last_run": "2026-12-02T03:59:23+0000"
 }
